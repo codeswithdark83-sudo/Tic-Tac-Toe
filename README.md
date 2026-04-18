@@ -85,7 +85,7 @@ tic-tac-toe/
 **Jatin Kr. Koli**
 
 [![Email](https://img.shields.io/badge/Email-codeswithdark83%40gmail.com-purple?style=flat&logo=gmail)](mailto:codeswithdark83@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-codeswithdark83--suddo-181717?style=flat&logo=github)](https://github.com/codeswithdark83-suddo)
+[![GitHub](https://img.shields.io/badge/GitHub-codeswithdark83--suddo-181717?style=flat&logo=github)](https://github.com/codeswithdark83-sudo)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-jatin--kr--koli-0A66C2?style=flat&logo=linkedin)](https://www.linkedin.com/in/jatin-kr-koli)
 [![Instagram](https://img.shields.io/badge/Instagram-call__me__jk__dark-E4405F?style=flat&logo=instagram)](https://instagram.com/call_me_jk_dark)
 
